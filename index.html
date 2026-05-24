@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GAIG — We Build the Future, Not Just Code</title>
+    <meta name="description" content="Human Intent. Artificial Execution. Premium Tech Solutions for Tomorrow’s Leaders. Experience the GAIG premium dark mode command center landing page.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,600;0,700;0,800;1,400;1,700&family=JetBrains+Mono:wght@300;400;500;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Background Grid and Overlay -->
+    <div class="circuit-bg"></div>
+    <div class="scanline"></div>
+    <div class="glow-overlay"></div>
+
+    <!-- Navigation Header -->
+    <header class="navbar-header">
+        <nav class="navbar" id="main-navbar">
+            <div class="nav-logo">
+                <a href="#" class="brand-wrapper"><img src="image_0.png" class="nav-logo logo-image" id="logo-img" alt="GAIG"><div class="brand-text-group"><span class="brand-main">GAIG</span><span class="brand-sub">// Genius Artificial Intelligence Guidance</span></div></a>
+            </div>
+            <div class="nav-links">
+                <a href="#solutions" class="nav-link">Solutions</a>
+                <a href="#architecture" class="nav-link">Architecture</a>
+                <a href="#telemetry" class="nav-link">Telemetry</a>
+                <a href="#docs" class="nav-link">Documentation</a>
+            </div>
+            <div class="nav-actions">
+                <a href="#console" class="btn-secondary">Access Console</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Command Center Viewport -->
+    <main class="hero-container">
+        <!-- HUD Left Border telemetry -->
+        <div class="hud-panel hud-left">
+            <div class="hud-item">
+                <span class="hud-label">SYS_STATE</span>
+                <span class="hud-value status-online">ACTIVE</span>
+            </div>
+            <div class="hud-item">
+                <span class="hud-label">LATENCY</span>
+                <span class="hud-value">12ms</span>
+            </div>
+            <div class="hud-item">
+                <span class="hud-label">COGNITIVE_CORE</span>
+                <span class="hud-value">99.8%</span>
+            </div>
+            <div class="hud-item">
+                <span class="hud-label">NODES</span>
+                <span class="hud-value">1,024 / ON</span>
+            </div>
+            <div class="hud-grid-deco"></div>
+        </div>
+
+        <!-- HUD Right Border telemetry -->
+        <div class="hud-panel hud-right">
+            <div class="hud-item">
+                <span class="hud-label">COORDINATES</span>
+                <span class="hud-value text-cyan" id="coord-display">X: 0.00 Y: 0.00</span>
+            </div>
+            <div class="hud-item">
+                <span class="hud-label">INTENT_VECTOR</span>
+                <span class="hud-value">RESOLVED</span>
+            </div>
+            <div class="hud-item">
+                <span class="hud-label">SECURE_TUNNEL</span>
+                <span class="hud-value text-cyan">ESTABLISHED</span>
+            </div>
+            <div class="hud-item">
+                <span class="hud-label">EPOCH_TIME</span>
+                <span class="hud-value" id="epoch-display">0000000000</span>
+            </div>
+            <div class="hud-grid-deco-right"></div>
+        </div>
+
+        <!-- Main Content Area -->
+        <div class="hero-content">
+            <div class="content-wrapper">
+                <div class="badge-container">
+                    <span class="tech-badge">
+                        <span class="badge-dot"></span>
+                        PREMIUM TECH SUITE v4.0
+                    </span>
+                </div>
+                
+                <h1 class="hero-title" id="hero-headline">
+                    GAIG: We Build the <span class="text-gradient">Future</span>, Not Just Code.
+                </h1>
+                
+                <p class="hero-subtitle">
+                    Human Intent. Artificial Execution. Premium Tech Solutions for Tomorrow’s Leaders.
+                </p>
+
+                <div class="cta-container">
+                    <button class="btn-primary" id="cta-deploy-btn">
+                        <span class="btn-glow"></span>
+                        <span class="btn-text">Deploy Now</span>
+                        <svg class="btn-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="5" y1="12" x2="19" y2="12"></line>
+                            <polyline points="12 5 19 12 12 19"></polyline>
+                        </svg>
+                    </button>
+                    
+                    <div class="tech-specs">
+                        <div class="spec-item">
+                            <span class="spec-label">Engine:</span>
+                            <span class="spec-val">Titan-V3</span>
+                        </div>
+                        <div class="spec-divider"></div>
+                        <div class="spec-item">
+                            <span class="spec-label">Uptime:</span>
+                            <span class="spec-val">99.999%</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Central 3D Canvas Container -->
+        <div class="canvas-container" id="canvas-wrap">
+            <canvas id="hologram-canvas"></canvas>
+            
+            <!-- Floating Holographic Info Overlay -->
+            <div class="holo-overlay-info">
+                <div class="holo-card">
+                    <div class="holo-header">
+                        <div class="holo-indicator"></div>
+                        <span class="holo-title">G-CUBE CORE TELEMETRY</span>
+                    </div>
+                    <div class="holo-body">
+                        <div class="holo-line"><span>ROT_SPD:</span> <span id="rot-speed-val">0.005 rad/s</span></div>
+                        <div class="holo-line"><span>PARTICLES:</span> <span>512 NODES</span></div>
+                        <div class="holo-line"><span>CONVERGENCE:</span> <span class="text-cyan">94.7%</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Bottom UI border elements -->
+        <div class="bottom-hud-bar">
+            <div class="hud-terminal-preview">
+                <span class="term-prompt">gaig@operator:~$</span>
+                <span class="term-text" id="term-text-dynamic">initializing quantum engine connection...</span>
+            </div>
+            <div class="hud-system-time" id="system-time">
+                SYS_TIME: 20:16:24
+            </div>
+        </div>
+    </main>
+
+    <!-- Operational Modules (Services) Section -->
+    <section id="solutions" class="modules-section">
+        <div class="section-container">
+            <!-- Section Badge -->
+            <div class="section-badge-wrapper">
+                <span class="section-badge">// OPERATIONAL_MODULES</span>
+            </div>
+            
+            <!-- Section Header -->
+            <div class="section-header">
+                <h2 class="section-title">Engineered to Scale Your Core Business</h2>
+                <p class="section-subtitle">
+                    Fusing human intent with artificial execution to deploy resilient, ultra-scalable production architectures.
+                </p>
+            </div>
+
+            <!-- Services Grid -->
+            <div class="services-grid">
+                <!-- MOD_01: Next-Gen Web & App Dev -->
+                <div class="cyber-card" id="mod-web-app">
+                    <div class="card-border-glow"></div>
+                    <div class="card-inner">
+                        <div class="card-header-deco">
+                            <span class="card-id">MOD_01</span>
+                            <div class="mod-status"><span class="status-dot-blink"></span><span class="status-label">STATUS: OPERATIONAL</span></div>
+                            <div class="deco-dots"><span></span><span></span></div>
+                        </div>
+                        <div class="card-icon-wrapper">
+                            <svg class="module-icon" viewBox="0 0 24 24" width="32" height="32" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="16 18 22 12 16 6"></polyline>
+                                <polyline points="8 6 2 12 8 18"></polyline>
+                                <line x1="14" y1="4" x2="10" y2="20"></line>
+                            </svg>
+                        </div>
+                        <h3 class="card-title">Next-Gen Web & App Dev</h3>
+                        <p class="card-description">
+                            Ultra-fast, AI-orchestrated digital ecosystems built on Next.js, Framer, and Flutter. Designed for high conversion and immersive UI/UX.
+                        </p>
+                        <a href="#console" class="card-action-btn"><span>LAUNCH INTEGRATION</span><svg class="arrow-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></a>
+                        <div class="card-footer-tags">
+                            <span class="tech-chip">Next.js</span>
+                            <span class="tech-chip">Flutter</span>
+                            <span class="tech-chip">Figma</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- MOD_02: Intelligent Automation -->
+                <div class="cyber-card" id="mod-automation">
+                    <div class="card-border-glow"></div>
+                    <div class="card-inner">
+                        <div class="card-header-deco">
+                            <span class="card-id">MOD_02</span>
+                            <div class="mod-status"><span class="status-dot-blink"></span><span class="status-label">STATUS: OPERATIONAL</span></div>
+                            <div class="deco-dots"><span></span><span></span></div>
+                        </div>
+                        <div class="card-icon-wrapper">
+                            <svg class="module-icon" viewBox="0 0 24 24" width="32" height="32" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="12" cy="12" r="3"></circle>
+                                <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"></path>
+                            </svg>
+                        </div>
+                        <h3 class="card-title">Intelligent Automation</h3>
+                        <p class="card-description">
+                            Custom AI Agents, automated CRM pipelines, and smart WhatsApp bots. Eliminate repetitive workflows and run your business on auto-pilot.
+                        </p>
+                        <a href="#console" class="card-action-btn"><span>LAUNCH INTEGRATION</span><svg class="arrow-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></a>
+                        <div class="card-footer-tags">
+                            <span class="tech-chip">AI Agents</span>
+                            <span class="tech-chip">Make.com</span>
+                            <span class="tech-chip">Python</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- MOD_03: School & Coaching Tech -->
+                <div class="cyber-card" id="mod-school-tech">
+                    <div class="card-border-glow"></div>
+                    <div class="card-inner">
+                        <div class="card-header-deco">
+                            <span class="card-id">MOD_03</span>
+                            <div class="mod-status"><span class="status-dot-blink"></span><span class="status-label">STATUS: OPERATIONAL</span></div>
+                            <div class="deco-dots"><span></span><span></span></div>
+                        </div>
+                        <div class="card-icon-wrapper">
+                            <svg class="module-icon" viewBox="0 0 24 24" width="32" height="32" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                                <path d="M6 12v5c0 2 2 3 6 3s6-1 6-3v-5"></path>
+                                <line x1="12" y1="22" x2="12" y2="15"></line>
+                            </svg>
+                        </div>
+                        <h3 class="card-title">School & Coaching Tech</h3>
+                        <p class="card-description">
+                            End-to-end institutional digitization. Smart student trackers, automated testing systems, and premium dashboards to scale operations.
+                        </p>
+                        <a href="#console" class="card-action-btn"><span>LAUNCH INTEGRATION</span><svg class="arrow-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></a>
+                        <div class="card-footer-tags">
+                            <span class="tech-chip">Glide</span>
+                            <span class="tech-chip">Kodular</span>
+                            <span class="tech-chip">Databases</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Access Console Modal Overlay -->
+    <div class="console-modal-overlay" id="access-modal">
+        <div class="console-card" id="modal-card">
+            <div class="console-card-header">
+                <span class="console-alert">[SYS_ALERT: INITIATING COGNITIVE HANDSHAKE]</span>
+                <button class="console-close-btn" id="close-modal-btn">[X] CLOSE_CONSOLES</button>
+            </div>
+            <form class="console-form" id="console-intent-form">
+                <!-- Name -->
+                <div class="form-group">
+                    <label class="form-label" for="client-name">Operator_Name</label>
+                    <div class="input-wrapper">
+                        <span class="prompt-icon">&gt;</span>
+                        <input type="text" id="client-name" name="clientName" class="form-input" placeholder="Enter Operator Name" required>
+                    </div>
+                </div>
+                <!-- Email -->
+                <div class="form-group">
+                    <label class="form-label" for="client-email">Secure_Email</label>
+                    <div class="input-wrapper">
+                        <span class="prompt-icon">&gt;</span>
+                        <input type="email" id="client-email" name="clientEmail" class="form-input" placeholder="Enter Corporate Email" required>
+                    </div>
+                </div>
+                <!-- Module Select -->
+                <div class="form-group">
+                    <label class="form-label" for="module-select">Target_Registry</label>
+                    <div class="input-wrapper select-wrapper">
+                        <select id="module-select" name="moduleSelect" class="form-select" required>
+                            <option value="" disabled selected>Select Module Vector</option>
+                            <option value="MOD_01">[MOD_01: Next-Gen Web & App Dev]</option>
+                            <option value="MOD_02">[MOD_02: Intelligent Automation]</option>
+                            <option value="MOD_03">[MOD_03: School & Coaching Tech]</option>
+                        </select>
+                    </div>
+                </div>
+                <!-- Project Description -->
+                <div class="form-group">
+                    <label class="form-label" for="project-intent">Project_Intent</label>
+                    <div class="input-wrapper">
+                        <textarea id="project-intent" name="projectIntent" class="form-textarea" rows="3" placeholder="Brief project goals & intent parameters..." required></textarea>
+                    </div>
+                </div>
+                <!-- Submit -->
+                <button type="submit" class="console-submit-btn" id="submit-intent-btn">
+                    <span class="submit-text">[ DEPLOY INTENT MATRIX ]</span>
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Three.js Library -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <!-- Custom JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
